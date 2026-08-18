@@ -1,0 +1,1251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Realtooth | Best Dental Clinic in Lucknow | No.1 Dental Care & Implants</title>
+  <meta name="description" content="Realtooth is Lucknow's #No.1 Dental Clinic offering painless root canals, dental implants, Invisalign clear aligners, teeth whitening, and smile design across 5 branches in Lucknow.">
+  <meta name="keywords" content="Realtooth, dental clinic in lucknow, best dentist in lucknow, dental implants lucknow, invisalign lucknow, braces lucknow, root canal treatment lucknow">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220%22%20%220%22%20100%20100%22><text y=%22.9em%22 font-size=%2290%22>🦷</text></svg>">
+  
+  <!-- Google Fonts: Inter & Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top Announcement / Emergency Bar -->
+  <div class="top-bar" id="topBar">
+    <div class="container top-bar-content">
+      <div class="top-bar-left">
+        <span class="badge-pill"><i class="fa-solid fa-award"></i> Lucknow’s #No.1 Dental Clinic</span>
+        <span class="top-info"><i class="fa-regular fa-clock"></i> Mon - Sun: 9:00 AM - 8:30 PM</span>
+        <span class="top-info d-none-mobile"><i class="fa-solid fa-location-dot"></i> 5 Branches Across Lucknow</span>
+      </div>
+      <div class="top-bar-right">
+        <a href="tel:+918881900300" class="top-call-link">
+          <i class="fa-solid fa-phone-volume"></i> Hotline: <strong>+91-8881900300</strong>
+        </a>
+        <a href="https://wa.me/918881900300?text=Hello%20Realtooth,%20I%20would%20like%20to%20book%20an%20appointment" target="_blank" class="top-wa-link">
+          <i class="fa-brands fa-whatsapp"></i> Chat with Us
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header / Navigation Bar -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-container">
+      <!-- Logo -->
+      <a href="#hero" class="brand-logo" aria-label="Realtooth Home">
+        <div class="logo-icon-wrap">
+          <svg class="tooth-svg" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2C8.5 2 6 4 6 7c0 2.5 1.5 5 2 8 .5 3 2 7 4 7s3.5-4 4-7c.5-3 2-5.5 2-8 0-3-2.5-5-6-5zm-2.2 4.2c.4-.7 1.2-1.2 2.2-1.2s1.8.5 2.2 1.2c.2.4.1.9-.3 1.1-.4.2-.9.1-1.1-.3-.2-.4-.5-.6-.8-.6s-.6.2-.8.6c-.2.4-.7.5-1.1.3-.4-.2-.5-.7-.3-1.1z"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">REALTOOTH</span>
+          <span class="brand-sub">Dental Clinic & Implant Center</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#treatments" class="nav-link">Treatments</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+          <li><a href="#doctors" class="nav-link">Our Doctors</a></li>
+          <li><a href="#branches" class="nav-link">5 Clinics</a></li>
+          <li><a href="#why-us" class="nav-link">Why Choose Us</a></li>
+          <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+          <li><a href="#faq" class="nav-link">FAQs</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header CTAs -->
+      <div class="header-actions">
+        <a href="tel:+918881900300" class="btn btn-outline-call d-none-mobile">
+          <i class="fa-solid fa-phone"></i>
+          <span>Call Now</span>
+        </a>
+        <button class="btn btn-primary open-modal-btn" data-modal="appointmentModal">
+          <i class="fa-regular fa-calendar-check"></i>
+          <span>Book Appointment</span>
+        </button>
+        <!-- Mobile Menu Hamburger Button -->
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="mobile-drawer-inner">
+      <div class="mobile-drawer-header">
+        <div class="brand-text">
+          <span class="brand-name">REALTOOTH</span>
+          <span class="brand-sub">Lucknow's #1 Dental Clinic</span>
+        </div>
+        <button class="close-drawer" id="closeDrawer">&times;</button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="#hero" class="mobile-nav-link">Home</a></li>
+        <li><a href="#treatments" class="mobile-nav-link">Specialised Treatments</a></li>
+        <li><a href="#about" class="mobile-nav-link">About Realtooth</a></li>
+        <li><a href="#doctors" class="mobile-nav-link">Our Expert Dentists</a></li>
+        <li><a href="#branches" class="mobile-nav-link">5 Lucknow Branches</a></li>
+        <li><a href="#why-us" class="mobile-nav-link">Why Choose Realtooth</a></li>
+        <li><a href="#testimonials" class="mobile-nav-link">Patient Reviews</a></li>
+        <li><a href="#faq" class="mobile-nav-link">Frequently Asked Questions</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact & Locations</a></li>
+      </ul>
+      <div class="mobile-drawer-actions">
+        <a href="tel:+918881900300" class="btn btn-outline-call w-100 mb-2">
+          <i class="fa-solid fa-phone"></i> Call +91-8881900300
+        </a>
+        <button class="btn btn-primary w-100 open-modal-btn" data-modal="appointmentModal">
+          <i class="fa-regular fa-calendar-check"></i> Book Consultation
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="hero">
+    <div class="hero-bg-gradient"></div>
+    <div class="container hero-container">
+      
+      <!-- Hero Left: Headlines & Trust -->
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          <span>Lucknow’s #No.1 Dental Clinic & Implant Center</span>
+        </div>
+
+        <h1 class="hero-title">
+          Best Dental Clinic Near You In <span class="text-highlight">Lucknow</span>
+        </h1>
+
+        <h2 class="hero-tagline">
+          Regain Your Smile with Pain-Free Dental Care
+        </h2>
+
+        <p class="hero-desc">
+          Experience world-class dentistry with 20+ years of clinical excellence. From single-sitting root canals & painless Swiss dental implants to invisible aligners and cosmetic smile makeovers across 5 prime locations in Lucknow.
+        </p>
+
+        <!-- Key Trust Badges -->
+        <div class="hero-trust-grid">
+          <div class="trust-item">
+            <div class="trust-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+            <div class="trust-text">
+              <strong>15,000+</strong>
+              <span>Happy Patients</span>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon"><i class="fa-solid fa-medal"></i></div>
+            <div class="trust-text">
+              <strong>20+ Years</strong>
+              <span>Clinical Excellence</span>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+            <div class="trust-text">
+              <strong>5 Clinics</strong>
+              <span>Across Lucknow</span>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon"><i class="fa-solid fa-star"></i></div>
+            <div class="trust-text">
+              <strong>4.9 / 5.0</strong>
+              <span>Google Rating</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Actions -->
+        <div class="hero-actions">
+          <a href="#treatments" class="btn btn-primary btn-lg">
+            <span>Explore Treatments</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="tel:+918881900300" class="btn btn-secondary-call btn-lg">
+            <i class="fa-solid fa-phone"></i>
+            <span>Emergency: +91-8881900300</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero Right: Quick Appointment Booking Form -->
+      <div class="hero-form-wrapper">
+        <div class="appointment-card">
+          <div class="card-header">
+            <span class="card-badge">Instant Booking</span>
+            <h3 class="card-title">Book Your Appointment</h3>
+            <p class="card-subtitle">Get a personalized consultation & treatment plan</p>
+          </div>
+
+          <form id="heroBookingForm" class="appointment-form">
+            <div class="form-group">
+              <label for="heroName"><i class="fa-regular fa-user"></i> Full Name *</label>
+              <input type="text" id="heroName" class="form-control" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="heroPhone"><i class="fa-solid fa-phone"></i> Phone Number *</label>
+              <input type="tel" id="heroPhone" class="form-control" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+            </div>
+
+            <div class="form-group">
+              <label for="heroBranch"><i class="fa-solid fa-location-dot"></i> Preferred Lucknow Branch *</label>
+              <select id="heroBranch" class="form-control" required>
+                <option value="" disabled selected>Select Nearest Branch</option>
+                <option value="Hazratganj">Hazratganj (Gokhale Marg)</option>
+                <option value="Gomti Nagar">Gomti Nagar (Omaxe Heights, Vibhuti Khand)</option>
+                <option value="Aliganj">Aliganj (Opp Kendriya Bhawan)</option>
+                <option value="Mahanagar">Mahanagar (Mandir Marg)</option>
+                <option value="Gomti Nagar Extension">Gomti Nagar Extension (Sector 1)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="heroConcern"><i class="fa-solid fa-tooth"></i> Dental Concern (Optional)</label>
+              <select id="heroConcern" class="form-control">
+                <option value="General Consultation">General Dental Checkup / Pain</option>
+                <option value="Dental Implants">Dental Implants (Missing Tooth)</option>
+                <option value="Root Canal Treatment">Root Canal Treatment (RCT)</option>
+                <option value="Braces & Aligners">Braces & Clear Aligners / Invisalign</option>
+                <option value="Smile Makeover & Veneers">Smile Makeover / Veneers</option>
+                <option value="Teeth Whitening">Teeth Whitening & Cleaning</option>
+                <option value="Tooth Extraction">Tooth / Wisdom Extraction</option>
+                <option value="Digital Dentures">Digital Dentures</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-submit-hero w-100">
+              <span>BOOK NOW</span>
+              <i class="fa-solid fa-circle-check"></i>
+            </button>
+
+            <div class="form-guarantee">
+              <i class="fa-solid fa-shield-halved"></i>
+              <span>100% Confidential • Zero Waiting Time Guarantee</span>
+            </div>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Highlights Feature Banner -->
+  <section class="highlights-strip">
+    <div class="container">
+      <div class="highlights-grid">
+        <div class="highlight-box">
+          <div class="icon-circle"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <div class="highlight-info">
+            <h4>100% Painless Dentistry</h4>
+            <p>Computerized local anesthesia & gentle care</p>
+          </div>
+        </div>
+        <div class="highlight-box">
+          <div class="icon-circle"><i class="fa-solid fa-microscope"></i></div>
+          <div class="highlight-info">
+            <h4>Digital 3D Technology</h4>
+            <p>Advanced 3D intraoral scanners & precise CBCT</p>
+          </div>
+        </div>
+        <div class="highlight-box">
+          <div class="icon-circle"><i class="fa-solid fa-shield-virus"></i></div>
+          <div class="highlight-info">
+            <h4>6-Step Sterilization</h4>
+            <p>Hospital-grade hygiene & autoclaved equipment</p>
+          </div>
+        </div>
+        <div class="highlight-box">
+          <div class="icon-circle"><i class="fa-solid fa-indian-rupee-sign"></i></div>
+          <div class="highlight-info">
+            <h4>Transparent & Affordable</h4>
+            <p>No hidden charges, easy EMI payment options</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Specialised Treatments Section -->
+  <section class="treatments-section" id="treatments">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="sub-heading">OUR SPECIALISED TREATMENTS</span>
+        <h2 class="section-title">Get a Personalized Treatment Plan</h2>
+        <p class="section-desc">Comprehensive oral care delivered with precision, state-of-the-art dental technology, and empathetic patient care.</p>
+      </div>
+
+      <div class="treatments-grid">
+        
+        <!-- Service 1: Root Canal -->
+        <div class="treatment-card">
+          <div class="treatment-image">
+            <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=600&auto=format&fit=crop&q=80" alt="Root Canal Treatment Lucknow" loading="lazy">
+            <span class="card-tag">Single Sitting</span>
+          </div>
+          <div class="treatment-body">
+            <div class="treatment-icon-small"><i class="fa-solid fa-tooth"></i></div>
+            <h3 class="treatment-name">Root Canal Treatment</h3>
+            <p class="treatment-text">Save your natural teeth with single-visit painless root canal therapy using microscopic rotary endodontics.</p>
+            <ul class="treatment-points">
+              <li><i class="fa-solid fa-check"></i> Zero pain computerized procedure</li>
+              <li><i class="fa-solid fa-check"></i> Completed in just 30-45 minutes</li>
+              <li><i class="fa-solid fa-check"></i> High-precision apex locators</li>
+            </ul>
+            <button class="btn btn-outline-primary w-100 open-modal-btn" data-treatment="Root Canal Treatment">
+              <span>Book Consultation</span> <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 2: Dental Implants -->
+        <div class="treatment-card featured-card">
+          <div class="featured-badge"><i class="fa-solid fa-fire"></i> Most Popular</div>
+          <div class="treatment-image">
+            <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=600&auto=format&fit=crop&q=80" alt="Dental Implants Lucknow" loading="lazy">
+            <span class="card-tag">Permanent Fix</span>
+          </div>
+          <div class="treatment-body">
+            <div class="treatment-icon-small"><i class="fa-solid fa-teeth"></i></div>
+            <h3 class="treatment-name">Dental Implants & Immediate Implants</h3>
+            <p class="treatment-text">Replace missing teeth permanently with genuine Swiss & German titanium implants that look and feel like natural teeth.</p>
+            <ul class="treatment-points">
+              <li><i class="fa-solid fa-check"></i> Immediate teeth in 72 hours</li>
+              <li><i class="fa-solid fa-check"></i> Lifetime implant warranty</li>
+              <li><i class="fa-solid fa-check"></i> 99.4% clinical success rate</li>
+            </ul>
+            <button class="btn btn-primary w-100 open-modal-btn" data-treatment="Dental Implants">
+              <span>Book Consultation</span> <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 3: Braces & Aligners -->
+        <div class="treatment-card">
+          <div class="treatment-image">
+            <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?w=600&auto=format&fit=crop&q=80" alt="Invisalign and Braces Lucknow" loading="lazy">
+            <span class="card-tag">Clear Aligners</span>
+          </div>
+          <div class="treatment-body">
+            <div class="treatment-icon-small"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+            <h3 class="treatment-name">Braces & Invisible Aligners</h3>
+            <p class="treatment-text">Straighten crooked teeth discreetly with customized Clear Aligners and Invisalign without uncomfortable metal wires.</p>
+            <ul class="treatment-points">
+              <li><i class="fa-solid fa-check"></i> Nearly invisible & removable</li>
+              <li><i class="fa-solid fa-check"></i> 3D digital smile simulation</li>
+              <li><i class="fa-solid fa-check"></i> Ceramic & self-ligating options</li>
+            </ul>
+            <button class="btn btn-outline-primary w-100 open-modal-btn" data-treatment="Braces and Aligners">
+              <span>Book Consultation</span> <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 4: Crowns and Bridges -->
+        <div class="treatment-card">
+          <div class="treatment-image">
+            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600&auto=format&fit=crop&q=80" alt="Crowns and Bridges Lucknow" loading="lazy">
+            <span class="card-tag">CAD/CAM</span>
+          </div>
+          <div class="treatment-body">
+            <div class="treatment-icon-small"><i class="fa-solid fa-gem"></i></div>
+            <h3 class="treatment-name">Crowns and Bridges</h3>
+            <p class="treatment-text">Restore strength and aesthetics with precision CAD/CAM engineered metal-free Zirconia and E-max ceramic crowns.</p>
+            <ul class="treatment-points">
+              <li><i class="fa-solid fa-check"></i> Natural shade & texture matching</li>
+              <li><i class="fa-solid fa-check"></i> 10-15 Years warranty available</li>
+              <li><i class="fa-solid fa-check"></i> High fracture resistance</li>
+            </ul>
+            <button class="btn btn-outline-primary w-100 open-modal-btn" data-treatment="Crowns and Bridges">
+              <span>Book Consultation</span> <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 5: Cosmetic Dentistry & Veneers -->
+        <div class="treatment-card">
+          <div class="treatment-image">
+            <img src="https://images.unsplash.com/photo-1571772996211-2f02c9727629?w=600&auto=format&fit=crop&q=80" alt="Cosmetic Dentistry & Veneers Lucknow" loading="lazy">
+            <span class="card-tag">Smile Makeover</span>
+          </div>
+          <div class="treatment-body">
+            <div class="treatment-icon-small"><i class="fa-solid fa-face-smile"></i></div>
+            <h3 class="treatment-name">Cosmetic Dentistry & Veneers</h3>
+            <p class="treatment-text">Design your dream Hollywood smile with porcelain veneers, laminates, diastema closure, and gum contouring.</p>
+            <ul class="treatment-points">
+              <li><i class="fa-solid fa-check"></i> Ultra-thin porcelain veneers</li>
+              <li><i class="fa-solid fa-check"></i> Fix gaps, chips & deep stains</li>
+              <li><i class="fa-solid fa-check"></i> Instant aesthetic transformation</li>
+            </ul>
+            <button class="btn btn-outline-primary w-100 open-modal-btn" data-treatment="Cosmetic Dentistry & Veneers">
+              <span>Book Consultation</span> <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 6: Teeth Whitening & Cleaning -->
+        <div class="treatment-card">
+          <div class="treatment-image">
+            <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=600&auto=format&fit=crop&q=80" alt="Teeth Whitening Lucknow" loading="lazy">
+            <span class="card-tag">Laser Brightening</span>
+          </div>
+          <div class="treatment-body">
+            <div class="treatment-icon-small"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+            <h3 class="treatment-name">Teeth Whitening & Scaling</h3>
+            <p class="treatment-text">Get up to 6 to 8 shades whiter teeth in under 45 minutes with advanced cool-light laser teeth whitening and ultrasonic scaling.</p>
+            <ul class="treatment-points">
+              <li><i class="fa-solid fa-check"></i> Removes tea, coffee & tobacco stains</li>
+              <li><i class="fa-solid fa-check"></i> Enamel-safe painless technology</li>
+              <li><i class="fa-solid fa-check"></i> Ultrasonic tartar removal</li>
+            </ul>
+            <button class="btn btn-outline-primary w-100 open-modal-btn" data-treatment="Teeth Whitening & Cleaning">
+              <span>Book Consultation</span> <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 7: Tooth & Wisdom Extraction -->
+        <div class="treatment-card">
+          <div class="treatment-image">
+            <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?w=600&auto=format&fit=crop&q=80" alt="Wisdom Tooth Extraction Lucknow" loading="lazy">
+            <span class="card-tag">Painless Surgery</span>
+          </div>
+          <div class="treatment-body">
+            <div class="treatment-icon-small"><i class="fa-solid fa-user-doctor"></i></div>
+            <h3 class="treatment-name">Painless Tooth Extraction</h3>
+            <p class="treatment-text">Expert surgical removal of impacted wisdom teeth and damaged teeth with gentle technique and rapid healing protocols.</p>
+            <ul class="treatment-points">
+              <li><i class="fa-solid fa-check"></i> Traumatic-free modern extraction</li>
+              <li><i class="fa-solid fa-check"></i> Impacted third molar specialist</li>
+              <li><i class="fa-solid fa-check"></i> Detailed post-operative support</li>
+            </ul>
+            <button class="btn btn-outline-primary w-100 open-modal-btn" data-treatment="Tooth Extraction">
+              <span>Book Consultation</span> <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 8: Digital Dentures -->
+        <div class="treatment-card">
+          <div class="treatment-image">
+            <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=600&auto=format&fit=crop&q=80" alt="Digital Dentures Lucknow" loading="lazy">
+            <span class="card-tag">Custom Fit</span>
+          </div>
+          <div class="treatment-body">
+            <div class="treatment-icon-small"><i class="fa-solid fa-teeth-open"></i></div>
+            <h3 class="treatment-name">Digital Dentures & Prosthetics</h3>
+            <p class="treatment-text">Comfortable, lightweight complete and partial 3D digitally-mapped flexible dentures designed for effortless chewing.</p>
+            <ul class="treatment-points">
+              <li><i class="fa-solid fa-check"></i> BPS certified digital dentures</li>
+              <li><i class="fa-solid fa-check"></i> Snug fit without gum irritation</li>
+              <li><i class="fa-solid fa-check"></i> Implant-supported denture options</li>
+            </ul>
+            <button class="btn btn-outline-primary w-100 open-modal-btn" data-treatment="Digital Dentures">
+              <span>Book Consultation</span> <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About Realtooth Dental Clinic Section -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <div class="about-wrapper">
+        
+        <!-- Left Image & Experience Showcase -->
+        <div class="about-media">
+          <div class="about-image-main">
+            <img src="https://images.unsplash.com/photo-1629909615184-74f495363b67?w=700&auto=format&fit=crop&q=80" alt="Realtooth Dental Clinic Lucknow" loading="lazy">
+          </div>
+          <div class="about-badge-floating">
+            <div class="badge-number">20+</div>
+            <div class="badge-label">Years of Dental Excellence in Lucknow</div>
+          </div>
+        </div>
+
+        <!-- Right Text Content -->
+        <div class="about-text-content">
+          <span class="sub-heading">ABOUT REALTOOTH DENTAL CLINIC</span>
+          <h2 class="section-title">Dental Hospital & Excellence Center in Lucknow</h2>
+          
+          <p class="about-lead">
+            At <strong>Realtooth</strong>, we provide top-quality dental care focused on patient comfort, precision, and complete satisfaction.
+          </p>
+
+          <p class="about-paragraph">
+            Our expert team offers an exhaustive range of specialized treatments—including teeth cleaning, teeth whitening, laser dentistry, single-sitting root canals, and advanced Swiss dental implants to help you achieve and maintain a radiant, healthy smile at affordable prices.
+          </p>
+
+          <p class="about-paragraph">
+            We specialize in painless tooth extraction with clear, informative guidance throughout your treatment journey. As the best dental clinic in Lucknow with 5 state-of-the-art centers, we ensure a welcoming, sterilized, and professional environment catering to all your family’s dental needs.
+          </p>
+
+          <!-- Key Highlights Grid -->
+          <div class="about-features-list">
+            <div class="about-feature-card">
+              <div class="feat-icon"><i class="fa-solid fa-certificate"></i></div>
+              <div class="feat-text">
+                <h5>Certified Specialists</h5>
+                <p>MDS dental surgeons & endodontists</p>
+              </div>
+            </div>
+            <div class="about-feature-card">
+              <div class="feat-icon"><i class="fa-solid fa-clock-rotate-left"></i></div>
+              <div class="feat-text">
+                <h5>Zero Waiting Time</h5>
+                <p>Prioritized scheduled appointments</p>
+              </div>
+            </div>
+            <div class="about-feature-card">
+              <div class="feat-icon"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+              <div class="feat-text">
+                <h5>0% Interest EMI</h5>
+                <p>Flexible payment plans available</p>
+              </div>
+            </div>
+            <div class="about-feature-card">
+              <div class="feat-icon"><i class="fa-solid fa-hospital-user"></i></div>
+              <div class="feat-text">
+                <h5>15,000+ Happy Patients</h5>
+                <p>Trusted across Uttar Pradesh & NRI patients</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-cta-bar">
+            <button class="btn btn-primary btn-lg open-modal-btn" data-modal="appointmentModal">
+              <i class="fa-regular fa-calendar-check"></i> Book Your Appointment
+            </button>
+            <a href="tel:+918881900300" class="about-phone-link">
+              <i class="fa-solid fa-phone"></i>
+              <div>
+                <span>Emergency Helpline</span>
+                <strong>+91-8881900300</strong>
+              </div>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Best Doctors For Dentistry Section -->
+  <section class="doctors-section" id="doctors">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="sub-heading">OUR LEADERSHIP & SPECIALISTS</span>
+        <h2 class="section-title">Best Doctors For Dentistry</h2>
+        <p class="section-desc">Consult with highly qualified, experienced dental surgeons and specialist doctors dedicated to painless clinical perfection.</p>
+      </div>
+
+      <div class="doctors-grid">
+        
+        <!-- Doctor 1: Dr Arpita Anand -->
+        <div class="doctor-card">
+          <div class="doctor-img-wrap">
+            <img src="https://images.unsplash.com/photo-1594824813590-789234b6b6e4?w=500&auto=format&fit=crop&q=80" alt="Dr. Arpita Anand - Dental Surgeon Lucknow" loading="lazy">
+            <div class="doc-badge">Expert Surgeon</div>
+          </div>
+          <div class="doctor-info">
+            <h3 class="doc-name">Dr. Arpita Anand</h3>
+            <p class="doc-designation">Expert Dental Surgeon & Aesthetic Specialist</p>
+            <p class="doc-desc">Specialized in facial aesthetics, smile makeover, laser dentistry, and advanced cosmetic restorations with over 15 years of surgical excellence.</p>
+            
+            <div class="doc-credentials">
+              <span><i class="fa-solid fa-graduation-cap"></i> BDS, MDS - Aesthetic Specialist</span>
+              <span><i class="fa-solid fa-calendar-check"></i> 15+ Years Clinical Experience</span>
+            </div>
+
+            <button class="btn btn-primary w-100 open-modal-btn" data-doctor="Dr. Arpita Anand">
+              <i class="fa-regular fa-calendar-plus"></i> Book Appointment with Dr. Arpita
+            </button>
+          </div>
+        </div>
+
+        <!-- Doctor 2: Dr Amit Anand -->
+        <div class="doctor-card">
+          <div class="doctor-img-wrap">
+            <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=500&auto=format&fit=crop&q=80" alt="Dr. Amit Anand - Implantologist Lucknow" loading="lazy">
+            <div class="doc-badge">Senior Specialist</div>
+          </div>
+          <div class="doctor-info">
+            <h3 class="doc-name">Dr. Amit Anand</h3>
+            <p class="doc-designation">Conservative Dentistry, Endodontics & Implantology</p>
+            <p class="doc-desc">Renowned specialist in single-sitting micro-endodontics (RCT), full mouth oral rehabilitation, and Swiss guided dental implants with 18+ years experience.</p>
+            
+            <div class="doc-credentials">
+              <span><i class="fa-solid fa-graduation-cap"></i> BDS, MDS - Endodontist & Implantologist</span>
+              <span><i class="fa-solid fa-calendar-check"></i> 18+ Years Clinical Experience</span>
+            </div>
+
+            <button class="btn btn-primary w-100 open-modal-btn" data-doctor="Dr. Amit Anand">
+              <i class="fa-regular fa-calendar-plus"></i> Book Appointment with Dr. Amit
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 Convenient Branches In Lucknow Section -->
+  <section class="branches-section" id="branches">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="sub-heading">FIND YOUR NEAREST CLINIC BRANCH</span>
+        <h2 class="section-title">5 Convenient Locations In Lucknow</h2>
+        <p class="section-desc">One Trusted Name • 5 Modern Dental Hubs across the city for easy accessibility and immediate dental care.</p>
+      </div>
+
+      <div class="branches-grid">
+        
+        <!-- Branch 1: Hazratganj -->
+        <div class="branch-card">
+          <div class="branch-header">
+            <div class="branch-icon"><i class="fa-solid fa-building-circle-check"></i></div>
+            <div>
+              <h3 class="branch-title">Hazratganj Branch</h3>
+              <span class="branch-tag">Central Lucknow</span>
+            </div>
+          </div>
+          <div class="branch-body">
+            <div class="branch-detail">
+              <i class="fa-solid fa-map-pin"></i>
+              <p>Ground Floor, Greenwood Apartment, Gokhale Marg, Near Redhill School, Lucknow – 226001, UP</p>
+            </div>
+            <div class="branch-detail">
+              <i class="fa-solid fa-phone"></i>
+              <a href="tel:+918081151138" class="branch-tel">+91-8081151138</a>
+            </div>
+            <div class="branch-detail">
+              <i class="fa-regular fa-clock"></i>
+              <p>Mon - Sun: 9:00 AM - 8:30 PM</p>
+            </div>
+          </div>
+          <div class="branch-actions">
+            <a href="tel:+918081151138" class="btn btn-outline-call">
+              <i class="fa-solid fa-phone"></i> Call Branch
+            </a>
+            <button class="btn btn-primary open-modal-btn" data-branch="Hazratganj">
+              Book Here
+            </button>
+          </div>
+        </div>
+
+        <!-- Branch 2: Gomti Nagar -->
+        <div class="branch-card">
+          <div class="branch-header">
+            <div class="branch-icon"><i class="fa-solid fa-building-circle-check"></i></div>
+            <div>
+              <h3 class="branch-title">Gomti Nagar Branch</h3>
+              <span class="branch-tag">Vibhuti Khand</span>
+            </div>
+          </div>
+          <div class="branch-body">
+            <div class="branch-detail">
+              <i class="fa-solid fa-map-pin"></i>
+              <p>Ground Floor, Tower No-1, Omaxe Heights, Vijaipur Colony, Vibhuti Khand, Lucknow – 226016</p>
+            </div>
+            <div class="branch-detail">
+              <i class="fa-solid fa-phone"></i>
+              <a href="tel:+918081151139" class="branch-tel">+91-8081151139</a>
+            </div>
+            <div class="branch-detail">
+              <i class="fa-regular fa-clock"></i>
+              <p>Mon - Sun: 9:00 AM - 8:30 PM</p>
+            </div>
+          </div>
+          <div class="branch-actions">
+            <a href="tel:+918081151139" class="btn btn-outline-call">
+              <i class="fa-solid fa-phone"></i> Call Branch
+            </a>
+            <button class="btn btn-primary open-modal-btn" data-branch="Gomti Nagar">
+              Book Here
+            </button>
+          </div>
+        </div>
+
+        <!-- Branch 3: Aliganj -->
+        <div class="branch-card">
+          <div class="branch-header">
+            <div class="branch-icon"><i class="fa-solid fa-building-circle-check"></i></div>
+            <div>
+              <h3 class="branch-title">Aliganj Branch</h3>
+              <span class="branch-tag">Sector H</span>
+            </div>
+          </div>
+          <div class="branch-body">
+            <div class="branch-detail">
+              <i class="fa-solid fa-map-pin"></i>
+              <p>Star Tower Building, Opp Kendriya Bhawan, Sector-H, Aliganj, Lucknow – 226016, UP</p>
+            </div>
+            <div class="branch-detail">
+              <i class="fa-solid fa-phone"></i>
+              <a href="tel:+918081151129" class="branch-tel">+91-8081151129</a>
+            </div>
+            <div class="branch-detail">
+              <i class="fa-regular fa-clock"></i>
+              <p>Mon - Sun: 9:00 AM - 8:30 PM</p>
+            </div>
+          </div>
+          <div class="branch-actions">
+            <a href="tel:+918081151129" class="btn btn-outline-call">
+              <i class="fa-solid fa-phone"></i> Call Branch
+            </a>
+            <button class="btn btn-primary open-modal-btn" data-branch="Aliganj">
+              Book Here
+            </button>
+          </div>
+        </div>
+
+        <!-- Branch 4: Mahanagar -->
+        <div class="branch-card">
+          <div class="branch-header">
+            <div class="branch-icon"><i class="fa-solid fa-building-circle-check"></i></div>
+            <div>
+              <h3 class="branch-title">Mahanagar Branch</h3>
+              <span class="branch-tag">Mandir Marg</span>
+            </div>
+          </div>
+          <div class="branch-body">
+            <div class="branch-detail">
+              <i class="fa-solid fa-map-pin"></i>
+              <p>C-117 H Sector A, Mandir Marg Mahanagar, Lucknow – 226006, Uttar Pradesh</p>
+            </div>
+            <div class="branch-detail">
+              <i class="fa-solid fa-phone"></i>
+              <a href="tel:+918081151128" class="branch-tel">+91-8081151128</a>
+            </div>
+            <div class="branch-detail">
+              <i class="fa-regular fa-clock"></i>
+              <p>Mon - Sun: 9:00 AM - 8:30 PM</p>
+            </div>
+          </div>
+          <div class="branch-actions">
+            <a href="tel:+918081151128" class="btn btn-outline-call">
+              <i class="fa-solid fa-phone"></i> Call Branch
+            </a>
+            <button class="btn btn-primary open-modal-btn" data-branch="Mahanagar">
+              Book Here
+            </button>
+          </div>
+        </div>
+
+        <!-- Branch 5: Gomti Nagar Extension -->
+        <div class="branch-card">
+          <div class="branch-header">
+            <div class="branch-icon"><i class="fa-solid fa-building-circle-check"></i></div>
+            <div>
+              <h3 class="branch-title">Gomti Nagar Ext. Branch</h3>
+              <span class="branch-tag">Sector 1</span>
+            </div>
+          </div>
+          <div class="branch-body">
+            <div class="branch-detail">
+              <i class="fa-solid fa-map-pin"></i>
+              <p>Kalptaru Apartment, Vardan Khand, Sector 1, Gomti Nagar Extension, Lucknow – 226010</p>
+            </div>
+            <div class="branch-detail">
+              <i class="fa-solid fa-phone"></i>
+              <a href="tel:+918726006319" class="branch-tel">+91-87260 06319</a>
+            </div>
+            <div class="branch-detail">
+              <i class="fa-regular fa-clock"></i>
+              <p>Mon - Sun: 9:00 AM - 8:30 PM</p>
+            </div>
+          </div>
+          <div class="branch-actions">
+            <a href="tel:+918726006319" class="btn btn-outline-call">
+              <i class="fa-solid fa-phone"></i> Call Branch
+            </a>
+            <button class="btn btn-primary open-modal-btn" data-branch="Gomti Nagar Extension">
+              Book Here
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Why To Choose Realtooth Section -->
+  <section class="why-us-section" id="why-us">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="sub-heading">WHY CHOOSE US</span>
+        <h2 class="section-title">Why To Choose Realtooth</h2>
+        <p class="section-desc">Delivering excellence in modern dentistry with uncompromising standards of medical safety, patient comfort, and clinical perfection.</p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-award"></i></div>
+          <h3 class="why-card-title">A Decade of Expertise</h3>
+          <p class="why-card-text">Over 20 years of trusted healthcare excellence and surgical leadership serving generations of families in Lucknow.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-user-doctor"></i></div>
+          <h3 class="why-card-title">Highly Qualified Experts</h3>
+          <p class="why-card-text">Highly skilled and experienced team of MDS doctors, specialized implantologists, and trained patient coordinators.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-laptop-medical"></i></div>
+          <h3 class="why-card-title">Cutting-Edge Technology</h3>
+          <p class="why-card-text">State-of-the-art facilities equipped with 3D intraoral digital scanners, computerized pain-free anesthesia, and digital X-rays.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
+          <h3 class="why-card-title">Personalised Care</h3>
+          <p class="why-card-text">Affordable, patient-centered, and customized care plans with zero rush and thorough patient education.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-hospital"></i></div>
+          <h3 class="why-card-title">Wide Range of Treatments</h3>
+          <p class="why-card-text">Consistently ranked among the top dental hospitals in India offering all dental specialties under one single roof.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-users"></i></div>
+          <h3 class="why-card-title">Trusted by Thousands</h3>
+          <p class="why-card-text">We have earned the trust of over 15,000 happy clients who have experienced remarkable, lasting smile transformations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews & Testimonials Section -->
+  <section class="testimonials-section" id="testimonials">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="sub-heading">PATIENT STORIES & TESTIMONIALS</span>
+        <h2 class="section-title">Reviews from Real Patients for Realtooth</h2>
+        <p class="section-desc">Read genuine experiences from individuals and families who regained their smiles with Realtooth.</p>
+        
+        <div class="google-rating-pill">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google Reviews" class="google-logo">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <span><strong>4.9 / 5.0</strong> (1,800+ Verified Patient Reviews)</span>
+        </div>
+      </div>
+
+      <div class="testimonials-grid">
+        
+        <div class="testimonial-card">
+          <div class="card-stars">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-quote">
+            "I had severe pain and was terrified of root canals. Dr. Amit Anand at Realtooth Gomti Nagar performed the RCT in a single sitting without ANY pain at all! The clinic is super clean and the staff is so caring."
+          </p>
+          <div class="reviewer-meta">
+            <div class="reviewer-avatar">RK</div>
+            <div class="reviewer-info">
+              <h4>Rajesh Kumar</h4>
+              <span>Root Canal Patient • Gomti Nagar</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="card-stars">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-quote">
+            "Got full mouth dental implants for my mother at Hazratganj branch. The 3D scan and guided surgery were flawless. She was able to eat comfortably within a few days. Best dental hospital in Lucknow!"
+          </p>
+          <div class="reviewer-meta">
+            <div class="reviewer-avatar">PS</div>
+            <div class="reviewer-info">
+              <h4>Pooja Srivastava</h4>
+              <span>Dental Implants • Hazratganj</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="card-stars">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-quote">
+            "Dr. Arpita Anand did my clear aligners treatment and cosmetic smile makeover. The results exceeded my expectations. My confidence has completely changed. Highly recommend Realtooth!"
+          </p>
+          <div class="reviewer-meta">
+            <div class="reviewer-avatar">AV</div>
+            <div class="reviewer-info">
+              <h4>Ananya Verma</h4>
+              <span>Clear Aligners • Aliganj</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section (Accordion) -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="sub-heading">GOT QUESTIONS?</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-desc">Clear answers to common questions about dental procedures, costs, healing, and appointments at Realtooth.</p>
+      </div>
+
+      <div class="faq-accordion-wrap">
+        
+        <!-- FAQ 1 -->
+        <div class="faq-item active">
+          <button class="faq-question" aria-expanded="true">
+            <span>What are the symptoms that indicate I need dental implants?</span>
+            <i class="fa-solid fa-plus faq-toggle-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>If you're experiencing symptoms such as severe tooth decay, missing teeth, difficulty chewing, sunken facial structure due to bone loss, or loose dentures, it might be time to consider dental implants. Our expert team at Realtooth evaluates your bone density with digital 3D scans and provides personalized recommendations for permanent tooth restoration.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>What are the other treatment options for teeth alignment and missing teeth?</span>
+            <i class="fa-solid fa-plus faq-toggle-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>For missing teeth, alternatives to implants include fixed bridges, removable partial dentures, and precision digital BPS dentures. For teeth alignment, options range from invisible clear aligners (Invisalign) to self-ligating metal and ceramic braces. The best option depends on your oral health, lifestyle, and aesthetic preference. Contact our dental clinic in Lucknow for a comprehensive consultation.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>What is the cost of dental implants at Realtooth?</span>
+            <i class="fa-solid fa-plus faq-toggle-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>The cost of dental implants varies based on factors such as the type of implant system (Swiss, German, or standard), whether bone grafting is required, the number of teeth being replaced, and custom crown material (Zirconia or ceramic). We maintain 100% transparent pricing and offer 0% interest EMI options. Please schedule a consultation for an exact transparent quote.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Which is the best dental clinic in Lucknow near me for implants and other treatments?</span>
+            <i class="fa-solid fa-plus faq-toggle-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>If you’re searching for the best dental clinic in Lucknow near you, Realtooth is the premier choice. With 5 conveniently located centers in Hazratganj, Gomti Nagar, Aliganj, Mahanagar, and Gomti Nagar Extension, Realtooth is renowned for painless dental implants, root canal therapy, braces, and cosmetic smile makeovers backed by 20+ years of trust.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Are dental implants, teeth braces, and aligners costly?</span>
+            <i class="fa-solid fa-plus faq-toggle-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>While dental implants and clear aligners are long-term investments in your health and self-confidence, Realtooth makes them accessible through competitive pricing, tailored treatment packages, and interest-free installment plans. We ensure world-class care without exorbitant costs.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 6 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Do dental implants take a lot of time to heal?</span>
+            <i class="fa-solid fa-plus faq-toggle-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>With our modern guided implantology and immediate loading protocols, many patients receive temporary teeth within 72 hours. Full osseointegration (bone bonding) typically takes 2 to 4 months, during which you experience normal day-to-day comfort. Our team provides step-by-step guidance throughout your recovery.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner Section -->
+  <section class="cta-banner-section" id="contact">
+    <div class="container">
+      <div class="cta-banner-card">
+        <div class="cta-banner-content">
+          <span class="cta-badge">Ready for a Healthy Smile?</span>
+          <h2 class="cta-title">Schedule Your Consultation at Realtooth Today</h2>
+          <p class="cta-subtitle">Walk in or book an appointment online at any of our 5 clinics in Lucknow. Experience pain-free dentistry with expert care.</p>
+          <div class="cta-banner-buttons">
+            <button class="btn btn-accent-green btn-lg open-modal-btn" data-modal="appointmentModal">
+              <i class="fa-regular fa-calendar-check"></i> Book Online Now
+            </button>
+            <a href="tel:+918881900300" class="btn btn-light-outline btn-lg">
+              <i class="fa-solid fa-phone"></i> Call: +91-8881900300
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      
+      <!-- Footer Col 1: Brand & Overview -->
+      <div class="footer-col brand-col">
+        <div class="brand-logo footer-logo">
+          <div class="logo-icon-wrap">
+            <svg class="tooth-svg" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2C8.5 2 6 4 6 7c0 2.5 1.5 5 2 8 .5 3 2 7 4 7s3.5-4 4-7c.5-3 2-5.5 2-8 0-3-2.5-5-6-5zm-2.2 4.2c.4-.7 1.2-1.2 2.2-1.2s1.8.5 2.2 1.2c.2.4.1.9-.3 1.1-.4.2-.9.1-1.1-.3-.2-.4-.5-.6-.8-.6s-.6.2-.8.6c-.2.4-.7.5-1.1.3-.4-.2-.5-.7-.3-1.1z"/>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">REALTOOTH</span>
+            <span class="brand-sub">Dental Clinic & Implant Center</span>
+          </div>
+        </div>
+        
+        <p class="footer-about-text">
+          Lucknow's #No.1 trusted dental healthcare destination. Over 20 years of painless dentistry, cutting-edge 3D technology, and patient-first care across 5 clinics in Lucknow.
+        </p>
+
+        <div class="footer-contact-primary">
+          <div class="contact-pill">
+            <i class="fa-solid fa-headset"></i>
+            <div>
+              <span>Central Helpline:</span>
+              <a href="tel:+918881900300"><strong>+91-8881900300</strong></a>
+            </div>
+          </div>
+          <div class="contact-pill">
+            <i class="fa-regular fa-clock"></i>
+            <div>
+              <span>Working Hours:</span>
+              <strong>Mon - Sun: 9:00 AM - 8:30 PM</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Col 2: Treatments Quick Links -->
+      <div class="footer-col">
+        <h4 class="footer-heading">Specialised Treatments</h4>
+        <ul class="footer-links">
+          <li><a href="#treatments">Root Canal Treatment (RCT)</a></li>
+          <li><a href="#treatments">Dental Implants & Immediate Implants</a></li>
+          <li><a href="#treatments">Invisalign & Clear Aligners</a></li>
+          <li><a href="#treatments">Crowns and Bridges (CAD/CAM)</a></li>
+          <li><a href="#treatments">Cosmetic Dentistry & Smile Makeover</a></li>
+          <li><a href="#treatments">Laser Teeth Whitening & Cleaning</a></li>
+          <li><a href="#treatments">Painless Wisdom Tooth Extraction</a></li>
+          <li><a href="#treatments">Digital & Flexible Dentures</a></li>
+        </ul>
+      </div>
+
+      <!-- Footer Col 3: 5 Branches Directory -->
+      <div class="footer-col branches-col">
+        <h4 class="footer-heading">Our 5 Clinics in Lucknow</h4>
+        
+        <div class="footer-branch-item">
+          <h6><i class="fa-solid fa-location-dot"></i> Hazratganj</h6>
+          <p>Ground Floor, Greenwood Apartment, Gokhale Marg</p>
+          <a href="tel:+918081151138"><i class="fa-solid fa-phone"></i> +91-8081151138</a>
+        </div>
+
+        <div class="footer-branch-item">
+          <h6><i class="fa-solid fa-location-dot"></i> Gomti Nagar</h6>
+          <p>Omaxe Heights, Vijaipur Colony, Vibhuti Khand</p>
+          <a href="tel:+918081151139"><i class="fa-solid fa-phone"></i> +91-8081151139</a>
+        </div>
+
+        <div class="footer-branch-item">
+          <h6><i class="fa-solid fa-location-dot"></i> Aliganj</h6>
+          <p>Star Tower Building, Opp Kendriya Bhawan, Sector-H</p>
+          <a href="tel:+918081151129"><i class="fa-solid fa-phone"></i> +91-8081151129</a>
+        </div>
+
+        <div class="footer-branch-item">
+          <h6><i class="fa-solid fa-location-dot"></i> Mahanagar</h6>
+          <p>C-117 H Sector A, Mandir Marg Mahanagar</p>
+          <a href="tel:+918081151128"><i class="fa-solid fa-phone"></i> +91-8081151128</a>
+        </div>
+
+        <div class="footer-branch-item">
+          <h6><i class="fa-solid fa-location-dot"></i> Gomti Nagar Extension</h6>
+          <p>Kalptaru Apartment, Sector 1, Gomti Nagar Ext.</p>
+          <a href="tel:+918726006319"><i class="fa-solid fa-phone"></i> +91-87260 06319</a>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Bottom Copyright -->
+    <div class="footer-bottom">
+      <div class="container footer-bottom-flex">
+        <p>&copy; 2026 Realtooth Dental Clinic. All Rights Reserved. Lucknow, Uttar Pradesh, India.</p>
+        <div class="footer-bottom-links">
+          <a href="#hero">Privacy Policy</a>
+          <span>•</span>
+          <a href="#hero">Terms of Service</a>
+          <span>•</span>
+          <a href="#hero">Patient Care</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Sticky Action Buttons -->
+  <div class="floating-actions">
+    <!-- WhatsApp Direct -->
+    <a href="https://wa.me/918881900300?text=Hello%20Realtooth,%20I%20would%20like%20to%20book%20an%20appointment" target="_blank" class="float-btn float-wa" aria-label="WhatsApp Chat" title="Chat on WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+      <span class="float-tooltip">WhatsApp Us</span>
+    </a>
+
+    <!-- Emergency Call -->
+    <a href="tel:+918881900300" class="float-btn float-call" aria-label="Call Helpline" title="Call Hotline">
+      <i class="fa-solid fa-phone"></i>
+      <span class="float-tooltip">Call Now</span>
+    </a>
+
+    <!-- Scroll To Top -->
+    <button class="float-btn float-top" id="scrollTopBtn" aria-label="Scroll to top" title="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+  </div>
+
+  <!-- Appointment Booking Modal Popup -->
+  <div class="modal-backdrop" id="appointmentModal">
+    <div class="modal-container">
+      <div class="modal-header">
+        <div>
+          <span class="modal-tag"><i class="fa-solid fa-tooth"></i> Realtooth Dental Clinic</span>
+          <h3 class="modal-title">Book Your Dental Consultation</h3>
+        </div>
+        <button class="modal-close" id="closeModal">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <p class="modal-sub">Fill out the details below and our patient care team will confirm your appointment instantly.</p>
+        
+        <form id="modalBookingForm" class="modal-form">
+          <div class="form-row">
+            <div class="form-group col-half">
+              <label for="modalName"><i class="fa-regular fa-user"></i> Full Name *</label>
+              <input type="text" id="modalName" class="form-control" placeholder="Your full name" required>
+            </div>
+            <div class="form-group col-half">
+              <label for="modalPhone"><i class="fa-solid fa-phone"></i> Mobile Number *</label>
+              <input type="tel" id="modalPhone" class="form-control" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group col-half">
+              <label for="modalBranch"><i class="fa-solid fa-location-dot"></i> Preferred Branch *</label>
+              <select id="modalBranch" class="form-control" required>
+                <option value="" disabled selected>Select Nearest Branch</option>
+                <option value="Hazratganj">Hazratganj (Gokhale Marg)</option>
+                <option value="Gomti Nagar">Gomti Nagar (Vibhuti Khand)</option>
+                <option value="Aliganj">Aliganj (Opp Kendriya Bhawan)</option>
+                <option value="Mahanagar">Mahanagar (Mandir Marg)</option>
+                <option value="Gomti Nagar Extension">Gomti Nagar Extension</option>
+              </select>
+            </div>
+            <div class="form-group col-half">
+              <label for="modalTreatment"><i class="fa-solid fa-stethoscope"></i> Select Treatment *</label>
+              <select id="modalTreatment" class="form-control" required>
+                <option value="General Checkup">General Dental Consultation</option>
+                <option value="Dental Implants">Dental Implants (Missing Tooth)</option>
+                <option value="Root Canal Treatment">Root Canal Treatment (RCT)</option>
+                <option value="Braces & Aligners">Braces & Clear Aligners</option>
+                <option value="Smile Makeover & Veneers">Cosmetic Smile Makeover</option>
+                <option value="Teeth Whitening">Teeth Whitening & Cleaning</option>
+                <option value="Tooth Extraction">Painless Tooth Extraction</option>
+                <option value="Digital Dentures">Digital Dentures</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="modalDate"><i class="fa-regular fa-calendar"></i> Preferred Date & Time (Optional)</label>
+            <input type="datetime-local" id="modalDate" class="form-control">
+          </div>
+
+          <div class="form-group">
+            <label for="modalMessage"><i class="fa-regular fa-comment-dots"></i> Any specific dental concerns or pain?</label>
+            <textarea id="modalMessage" class="form-control" rows="2" placeholder="Describe your symptoms or query (e.g. pain in lower molar, bleeding gums, etc.)"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-submit-hero w-100 mt-2">
+            <span>CONFIRM APPOINTMENT</span>
+            <i class="fa-solid fa-circle-check"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Alert -->
+  <div class="toast-notification" id="toastNotification">
+    <div class="toast-icon"><i class="fa-solid fa-circle-check"></i></div>
+    <div class="toast-content">
+      <h5 id="toastTitle">Appointment Requested!</h5>
+      <p id="toastMessage">Thank you! Our Realtooth clinic coordinator will call you within 15 minutes to confirm.</p>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
